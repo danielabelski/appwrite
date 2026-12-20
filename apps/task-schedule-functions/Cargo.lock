@@ -2918,9 +2918,9 @@ dependencies = [
 name = "utopia-client"
 version = "0.1.1"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "bytes",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "http",
  "http-body-util",
  "hyper",
@@ -2966,7 +2966,7 @@ dependencies = [
  "bytes",
  "cc",
  "foldhash",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "hashbrown",
  "indexmap",
  "rustix",
@@ -2983,7 +2983,7 @@ dependencies = [
  "async-nats",
  "bytes",
  "futures-util",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "opentelemetry",
  "redis",
  "serde",
@@ -2997,7 +2997,7 @@ dependencies = [
 name = "utopia-schedule"
 version = "0.1.0"
 dependencies = [
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "redis",
  "thiserror",
  "time",
@@ -3010,7 +3010,7 @@ name = "utopia-span"
 version = "0.1.0"
 dependencies = [
  "bytes",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "http-body-util",
  "hyper",
  "hyper-rustls",
